@@ -1,2 +1,2 @@
-# ELK-ThreatGuard
+# Wazuh-ThreatGuard
  Building and Operating a Mini Security Operations Center  (SOC)
